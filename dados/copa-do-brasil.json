@@ -1,7 +1,7 @@
 {
   "competicao": "Copa do Brasil",
   "fonte": "Copa do Brasil.xlsx",
-  "atualizadoEm": "2026-11-29T06:15:16.217180+00:00",
+  "atualizadoEm": "2026-11-29T22:18:20.686974+00:00",
   "regulamento": {
     "participantes": 64,
     "mataMata": "ida-e-volta",
@@ -1997,13 +1997,13 @@
           },
           "volta": {
             "rodadaCartola": 37,
-            "time1": 0.0,
-            "time2": 7.3,
+            "time1": 98.63,
+            "time2": 90.86,
             "status": "parcial"
           },
           "agregado": {
-            "time1": 87.34,
-            "time2": 99.61
+            "time1": 185.97,
+            "time2": 183.17
           },
           "vencedor": null,
           "empatadoNoAgregado": false,
@@ -2016,6 +2016,6 @@
   "cartola": {
     "rodadaAtual": 37,
     "mercadoFechado": true,
-    "bolaRolando": false
+    "bolaRolando": true
   }
 }
