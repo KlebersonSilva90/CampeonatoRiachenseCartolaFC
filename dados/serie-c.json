@@ -1,7 +1,7 @@
 {
   "serie": "C",
   "fonte": "Serie C2.xlsm",
-  "atualizadoEm": "2026-11-24T13:35:20",
+  "atualizadoEm": "2026-11-30T11:53:22",
   "regraResultado": {
     "vitoriaDiferencaMinima": 5,
     "pontosVitoria": 3,
@@ -11,262 +11,262 @@
     {
       "posicao": 1,
       "time": "Raio negro hd",
-      "pontos": 41,
-      "jogos": 17,
-      "vitorias": 13,
+      "pontos": 44,
+      "jogos": 18,
+      "vitorias": 14,
       "empates": 2,
       "derrotas": 2,
-      "pontosMarcados": 1611.31,
+      "pontosMarcados": 1716.97,
       "pontosSofridos": 1174.43,
-      "saldo": 436.88,
-      "media": 94.78
+      "saldo": 542.54,
+      "media": 95.39
     },
     {
       "posicao": 2,
-      "time": "Sociedad Football",
-      "pontos": 33,
-      "jogos": 17,
-      "vitorias": 10,
+      "time": "Cangaceiros Unnited FC",
+      "pontos": 36,
+      "jogos": 18,
+      "vitorias": 11,
       "empates": 3,
       "derrotas": 4,
-      "pontosMarcados": 1512.19,
-      "pontosSofridos": 1131.04,
-      "saldo": 381.15,
-      "media": 88.95
+      "pontosMarcados": 1703.92,
+      "pontosSofridos": 1459.24,
+      "saldo": 244.68,
+      "media": 94.66
     },
     {
       "posicao": 3,
-      "time": "Cangaceiros Unnited FC",
-      "pontos": 33,
-      "jogos": 17,
-      "vitorias": 10,
-      "empates": 3,
-      "derrotas": 4,
-      "pontosMarcados": 1610.66,
-      "pontosSofridos": 1371.78,
-      "saldo": 238.88,
-      "media": 94.74
+      "time": "maurícioriachesse",
+      "pontos": 34,
+      "jogos": 18,
+      "vitorias": 11,
+      "empates": 1,
+      "derrotas": 6,
+      "pontosMarcados": 1624.91,
+      "pontosSofridos": 1272.62,
+      "saldo": 352.29,
+      "media": 90.27
     },
     {
       "posicao": 4,
-      "time": "Camuri futebol club",
-      "pontos": 32,
-      "jogos": 17,
-      "vitorias": 9,
-      "empates": 5,
-      "derrotas": 3,
-      "pontosMarcados": 1468.02,
-      "pontosSofridos": 1052.52,
-      "saldo": 415.5,
-      "media": 86.35
+      "time": "Sociedad Football",
+      "pontos": 33,
+      "jogos": 18,
+      "vitorias": 10,
+      "empates": 3,
+      "derrotas": 5,
+      "pontosMarcados": 1594.4,
+      "pontosSofridos": 1238,
+      "saldo": 356.4,
+      "media": 88.58
     },
     {
       "posicao": 5,
-      "time": "maurícioriachesse",
-      "pontos": 31,
-      "jogos": 17,
-      "vitorias": 10,
-      "empates": 1,
-      "derrotas": 6,
-      "pontosMarcados": 1523.45,
-      "pontosSofridos": 1272.62,
-      "saldo": 250.83,
-      "media": 89.61
+      "time": "Camuri futebol club",
+      "pontos": 32,
+      "jogos": 18,
+      "vitorias": 9,
+      "empates": 5,
+      "derrotas": 4,
+      "pontosMarcados": 1536.48,
+      "pontosSofridos": 1131.88,
+      "saldo": 404.6,
+      "media": 85.36
     },
     {
       "posicao": 6,
-      "time": "Louco Fc 01",
-      "pontos": 29,
-      "jogos": 17,
+      "time": "KORINCHASU",
+      "pontos": 31,
+      "jogos": 18,
       "vitorias": 9,
-      "empates": 2,
-      "derrotas": 6,
-      "pontosMarcados": 1491.57,
-      "pontosSofridos": 1291.2,
-      "saldo": 200.37,
-      "media": 87.74
+      "empates": 4,
+      "derrotas": 5,
+      "pontosMarcados": 1603.78,
+      "pontosSofridos": 1396.47,
+      "saldo": 207.31,
+      "media": 89.1
     },
     {
       "posicao": 7,
-      "time": "KORINCHASU",
-      "pontos": 28,
-      "jogos": 17,
-      "vitorias": 8,
-      "empates": 4,
-      "derrotas": 5,
-      "pontosMarcados": 1509.37,
-      "pontosSofridos": 1366.97,
-      "saldo": 142.4,
-      "media": 88.79
+      "time": "Álef Pitbull",
+      "pontos": 30,
+      "jogos": 18,
+      "vitorias": 9,
+      "empates": 3,
+      "derrotas": 6,
+      "pontosMarcados": 1548.39,
+      "pontosSofridos": 1425.44,
+      "saldo": 122.95,
+      "media": 86.02
     },
     {
       "posicao": 8,
-      "time": "Álef Pitbull",
-      "pontos": 27,
-      "jogos": 17,
-      "vitorias": 8,
-      "empates": 3,
-      "derrotas": 6,
-      "pontosMarcados": 1454.35,
-      "pontosSofridos": 1425.44,
-      "saldo": 28.91,
-      "media": 85.55
+      "time": "Louco Fc 01",
+      "pontos": 29,
+      "jogos": 18,
+      "vitorias": 9,
+      "empates": 2,
+      "derrotas": 7,
+      "pontosMarcados": 1579.03,
+      "pontosSofridos": 1384.46,
+      "saldo": 194.57,
+      "media": 87.72
     },
     {
       "posicao": 9,
-      "time": "Nelore myo",
-      "pontos": 26,
-      "jogos": 17,
-      "vitorias": 7,
-      "empates": 5,
-      "derrotas": 5,
-      "pontosMarcados": 1396.76,
-      "pontosSofridos": 1281.65,
-      "saldo": 115.11,
-      "media": 82.16
+      "time": "Wake Wake Fc98",
+      "pontos": 27,
+      "jogos": 18,
+      "vitorias": 8,
+      "empates": 3,
+      "derrotas": 7,
+      "pontosMarcados": 1592.59,
+      "pontosSofridos": 1434.9,
+      "saldo": 157.69,
+      "media": 88.48
     },
     {
       "posicao": 10,
-      "time": "Wake Wake Fc98",
-      "pontos": 24,
-      "jogos": 17,
+      "time": "SEPalmeiras Imponente",
+      "pontos": 26,
+      "jogos": 18,
       "vitorias": 7,
-      "empates": 3,
-      "derrotas": 7,
-      "pontosMarcados": 1485.63,
-      "pontosSofridos": 1352.69,
-      "saldo": 132.94,
-      "media": 87.39
+      "empates": 5,
+      "derrotas": 6,
+      "pontosMarcados": 1457.69,
+      "pontosSofridos": 1261.13,
+      "saldo": 196.56,
+      "media": 80.98
     },
     {
       "posicao": 11,
-      "time": "Inter Movistar 14",
-      "pontos": 23,
-      "jogos": 17,
+      "time": "Nelore myo",
+      "pontos": 26,
+      "jogos": 18,
       "vitorias": 7,
-      "empates": 2,
-      "derrotas": 8,
-      "pontosMarcados": 1280.96,
-      "pontosSofridos": 1290.78,
-      "saldo": -9.82,
-      "media": 75.35
+      "empates": 5,
+      "derrotas": 6,
+      "pontosMarcados": 1482.82,
+      "pontosSofridos": 1394.71,
+      "saldo": 88.11,
+      "media": 82.38
     },
     {
       "posicao": 12,
-      "time": "SEPalmeiras Imponente",
-      "pontos": 23,
-      "jogos": 17,
-      "vitorias": 6,
-      "empates": 5,
-      "derrotas": 6,
-      "pontosMarcados": 1379.13,
-      "pontosSofridos": 1261.13,
-      "saldo": 118,
-      "media": 81.13
+      "time": "Inter Movistar 14",
+      "pontos": 24,
+      "jogos": 18,
+      "vitorias": 7,
+      "empates": 3,
+      "derrotas": 8,
+      "pontosMarcados": 1361.17,
+      "pontosSofridos": 1373.79,
+      "saldo": -12.62,
+      "media": 75.62
     },
     {
       "posicao": 13,
       "time": "Racionais FC_81",
       "pontos": 22,
-      "jogos": 17,
+      "jogos": 18,
       "vitorias": 5,
       "empates": 7,
-      "derrotas": 5,
+      "derrotas": 6,
       "pontosMarcados": 1317.66,
-      "pontosSofridos": 1241.01,
-      "saldo": 76.65,
-      "media": 77.51
+      "pontosSofridos": 1335.05,
+      "saldo": -17.39,
+      "media": 73.2
     },
     {
       "posicao": 14,
       "time": "timão.riacho.FC.13",
       "pontos": 21,
-      "jogos": 17,
+      "jogos": 18,
       "vitorias": 6,
       "empates": 3,
-      "derrotas": 8,
+      "derrotas": 9,
       "pontosMarcados": 1095.27,
-      "pontosSofridos": 1191.36,
-      "saldo": -96.09,
-      "media": 64.43
+      "pontosSofridos": 1269.92,
+      "saldo": -174.65,
+      "media": 60.85
     },
     {
       "posicao": 15,
       "time": "pikachu 34",
       "pontos": 20,
-      "jogos": 17,
+      "jogos": 18,
       "vitorias": 5,
       "empates": 5,
-      "derrotas": 7,
+      "derrotas": 8,
       "pontosMarcados": 1117.49,
-      "pontosSofridos": 1375.34,
-      "saldo": -257.85,
-      "media": 65.73
+      "pontosSofridos": 1476.8,
+      "saldo": -359.31,
+      "media": 62.08
     },
     {
       "posicao": 16,
-      "time": "Contenda 1995 Fc",
-      "pontos": 17,
-      "jogos": 17,
+      "time": "Patativa Celeste FC",
+      "pontos": 18,
+      "jogos": 18,
       "vitorias": 5,
-      "empates": 2,
+      "empates": 3,
       "derrotas": 10,
-      "pontosMarcados": 594.95,
-      "pontosSofridos": 1043.36,
-      "saldo": -448.41,
-      "media": 35.0
+      "pontosMarcados": 899.4,
+      "pontosSofridos": 1468.76,
+      "saldo": -569.36,
+      "media": 49.97
     },
     {
       "posicao": 17,
-      "time": "Patativa Celeste FC",
-      "pontos": 15,
-      "jogos": 17,
-      "vitorias": 4,
-      "empates": 3,
-      "derrotas": 10,
-      "pontosMarcados": 786.34,
-      "pontosSofridos": 1382.7,
-      "saldo": -596.36,
-      "media": 46.26
+      "time": "Bruno_007MTB",
+      "pontos": 17,
+      "jogos": 18,
+      "vitorias": 5,
+      "empates": 2,
+      "derrotas": 11,
+      "pontosMarcados": 1191.17,
+      "pontosSofridos": 1364.49,
+      "saldo": -173.32,
+      "media": 66.18
     },
     {
       "posicao": 18,
-      "time": "FJM Miranda FC",
-      "pontos": 14,
-      "jogos": 17,
-      "vitorias": 4,
+      "time": "Contenda 1995 Fc",
+      "pontos": 17,
+      "jogos": 18,
+      "vitorias": 5,
       "empates": 2,
       "derrotas": 11,
-      "pontosMarcados": 1086.88,
-      "pontosSofridos": 1258.78,
-      "saldo": -171.9,
-      "media": 63.93
+      "pontosMarcados": 594.95,
+      "pontosSofridos": 1149.02,
+      "saldo": -554.07,
+      "media": 33.05
     },
     {
       "posicao": 19,
-      "time": "Bruno_007MTB",
-      "pontos": 14,
-      "jogos": 17,
+      "time": "FJM Miranda FC",
+      "pontos": 15,
+      "jogos": 18,
       "vitorias": 4,
-      "empates": 2,
+      "empates": 3,
       "derrotas": 11,
-      "pontosMarcados": 1111.81,
-      "pontosSofridos": 1296.03,
-      "saldo": -184.22,
-      "media": 65.4
+      "pontosMarcados": 1169.89,
+      "pontosSofridos": 1338.99,
+      "saldo": -169.1,
+      "media": 64.99
     },
     {
       "posicao": 20,
       "time": "Nautico1998",
       "pontos": 5,
-      "jogos": 17,
+      "jogos": 18,
       "vitorias": 1,
       "empates": 2,
-      "derrotas": 14,
-      "pontosMarcados": 437.74,
-      "pontosSofridos": 1210.71,
-      "saldo": -772.97,
-      "media": 25.75
+      "derrotas": 15,
+      "pontosMarcados": 467.24,
+      "pontosSofridos": 1305.12,
+      "saldo": -837.88,
+      "media": 25.96
     }
   ],
   "rodadas": [
@@ -3082,15 +3082,15 @@
           "mandante": {
             "cartoleiro": "Felipe Miranda",
             "time": "FJM Miranda FC",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 83.01,
+            "resultado": "E",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Matheus Oliveira",
             "time": "Inter Movistar 14",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 80.21,
+            "resultado": "E",
             "naoEscalou": false
           }
         },
@@ -3098,15 +3098,15 @@
           "mandante": {
             "cartoleiro": "Irakitan Villa",
             "time": "Patativa Celeste FC",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 113.06,
+            "resultado": "V",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Leandro Luiz",
             "time": "Nelore myo",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 86.06,
+            "resultado": "D",
             "naoEscalou": false
           }
         },
@@ -3114,15 +3114,15 @@
           "mandante": {
             "cartoleiro": "Robson",
             "time": "Camuri futebol club",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 68.46,
+            "resultado": "D",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Bruno Leonardo",
             "time": "Bruno_007MTB",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 79.36,
+            "resultado": "V",
             "naoEscalou": false
           }
         },
@@ -3130,15 +3130,15 @@
           "mandante": {
             "cartoleiro": "Ton Do Corte",
             "time": "Racionais FC_81",
-            "pontuacao": null,
-            "resultado": null,
-            "naoEscalou": false
+            "pontuacao": 0,
+            "resultado": "D",
+            "naoEscalou": true
           },
           "visitante": {
             "cartoleiro": "Álef Silva",
             "time": "Álef Pitbull",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 94.04,
+            "resultado": "V",
             "naoEscalou": false
           }
         },
@@ -3146,31 +3146,31 @@
           "mandante": {
             "cartoleiro": "Maurício",
             "time": "maurícioriachesse",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 101.46,
+            "resultado": "V",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Welliton",
             "time": "pikachu 34",
-            "pontuacao": null,
-            "resultado": null,
-            "naoEscalou": false
+            "pontuacao": 0,
+            "resultado": "D",
+            "naoEscalou": true
           }
         },
         {
           "mandante": {
             "cartoleiro": "Andre Santos",
             "time": "timão.riacho.FC.13",
-            "pontuacao": null,
-            "resultado": null,
-            "naoEscalou": false
+            "pontuacao": 0,
+            "resultado": "D",
+            "naoEscalou": true
           },
           "visitante": {
             "cartoleiro": "José Pierre",
             "time": "SEPalmeiras Imponente",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 78.56,
+            "resultado": "V",
             "naoEscalou": false
           }
         },
@@ -3178,15 +3178,15 @@
           "mandante": {
             "cartoleiro": "Matheus Silva",
             "time": "Wake Wake Fc98",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 106.96,
+            "resultado": "V",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Kayque Gomes",
             "time": "Sociedad Football",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 82.21,
+            "resultado": "D",
             "naoEscalou": false
           }
         },
@@ -3194,15 +3194,15 @@
           "mandante": {
             "cartoleiro": "Rauanderson",
             "time": "Contenda 1995 Fc",
-            "pontuacao": null,
-            "resultado": null,
-            "naoEscalou": false
+            "pontuacao": 0,
+            "resultado": "D",
+            "naoEscalou": true
           },
           "visitante": {
             "cartoleiro": "Heider",
             "time": "Raio negro hd",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 105.66,
+            "resultado": "V",
             "naoEscalou": false
           }
         },
@@ -3210,15 +3210,15 @@
           "mandante": {
             "cartoleiro": "Alex",
             "time": "KORINCHASU",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 94.41,
+            "resultado": "V",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Mikhail Azevedo",
             "time": "Nautico1998",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 29.5,
+            "resultado": "D",
             "naoEscalou": false
           }
         },
@@ -3226,15 +3226,15 @@
           "mandante": {
             "cartoleiro": "José lucas",
             "time": "Louco Fc 01",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 87.46,
+            "resultado": "D",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Felipe Cardoso",
             "time": "Cangaceiros Unnited FC",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 93.26,
+            "resultado": "V",
             "naoEscalou": false
           }
         }
