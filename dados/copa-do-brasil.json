@@ -1,7 +1,7 @@
 {
   "competicao": "Copa do Brasil",
   "fonte": "Copa do Brasil.xlsx",
-  "atualizadoEm": "2026-11-30T03:34:08.054002+00:00",
+  "atualizadoEm": "2026-11-30T14:24:06.605332+00:00",
   "regulamento": {
     "participantes": 64,
     "mataMata": "ida-e-volta",
@@ -1999,23 +1999,23 @@
             "rodadaCartola": 37,
             "time1": 102.91,
             "time2": 96.66,
-            "status": "parcial"
+            "status": "concluida"
           },
           "agregado": {
             "time1": 190.25,
             "time2": 188.97
           },
-          "vencedor": null,
+          "vencedor": "Coquinho bebidas",
           "empatadoNoAgregado": false,
-          "status": "em-andamento"
+          "status": "concluido"
         }
       ]
     }
   ],
   "avisos": [],
   "cartola": {
-    "rodadaAtual": 37,
-    "mercadoFechado": true,
+    "rodadaAtual": 38,
+    "mercadoFechado": false,
     "bolaRolando": false
   }
 }
