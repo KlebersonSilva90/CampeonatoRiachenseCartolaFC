@@ -1,7 +1,7 @@
 {
   "serie": "A",
   "fonte": "Serie A2.xlsm",
-  "atualizadoEm": "2026-11-30T11:38:06",
+  "atualizadoEm": "2026-12-03T17:05:46",
   "regraResultado": {
     "vitoriaDiferencaMinima": 5,
     "pontosVitoria": 3,
@@ -11,262 +11,262 @@
     {
       "posicao": 1,
       "time": "Coquinho bebidas",
-      "pontos": 38,
-      "jogos": 18,
+      "pontos": 39,
+      "jogos": 19,
       "vitorias": 12,
-      "empates": 2,
+      "empates": 3,
       "derrotas": 4,
-      "pontosMarcados": 1715.49,
-      "pontosSofridos": 1534.34,
-      "saldo": 181.15,
-      "media": 95.31
+      "pontosMarcados": 1791.65,
+      "pontosSofridos": 1613.1,
+      "saldo": 178.55,
+      "media": 94.3
     },
     {
       "posicao": 2,
       "time": "Óia o rato!",
-      "pontos": 34,
-      "jogos": 18,
-      "vitorias": 10,
+      "pontos": 37,
+      "jogos": 19,
+      "vitorias": 11,
       "empates": 4,
       "derrotas": 4,
-      "pontosMarcados": 1666.97,
-      "pontosSofridos": 1535.9,
-      "saldo": 131.07,
-      "media": 92.61
+      "pontosMarcados": 1761.88,
+      "pontosSofridos": 1622.71,
+      "saldo": 139.17,
+      "media": 92.73
     },
     {
       "posicao": 3,
       "time": "onça pintanda HD 13",
-      "pontos": 33,
-      "jogos": 18,
-      "vitorias": 10,
+      "pontos": 36,
+      "jogos": 19,
+      "vitorias": 11,
       "empates": 3,
       "derrotas": 5,
-      "pontosMarcados": 1691.5,
+      "pontosMarcados": 1788.51,
       "pontosSofridos": 1529.96,
-      "saldo": 161.54,
-      "media": 93.97
+      "saldo": 258.55,
+      "media": 94.13
     },
     {
       "posicao": 4,
-      "time": "JP90",
-      "pontos": 32,
-      "jogos": 18,
-      "vitorias": 9,
-      "empates": 5,
-      "derrotas": 4,
-      "pontosMarcados": 1619.42,
-      "pontosSofridos": 1466.99,
-      "saldo": 152.43,
-      "media": 89.97
+      "time": "kaio paredão FC 01",
+      "pontos": 33,
+      "jogos": 19,
+      "vitorias": 8,
+      "empates": 9,
+      "derrotas": 2,
+      "pontosMarcados": 1759,
+      "pontosSofridos": 1577.16,
+      "saldo": 181.84,
+      "media": 92.58
     },
     {
       "posicao": 5,
-      "time": "kaio paredão FC 01",
+      "time": "JP90",
       "pontos": 32,
-      "jogos": 18,
-      "vitorias": 8,
-      "empates": 8,
-      "derrotas": 2,
-      "pontosMarcados": 1680.24,
-      "pontosSofridos": 1501.0,
-      "saldo": 179.24,
-      "media": 93.35
+      "jogos": 19,
+      "vitorias": 9,
+      "empates": 5,
+      "derrotas": 5,
+      "pontosMarcados": 1706.23,
+      "pontosSofridos": 1561.9,
+      "saldo": 144.33,
+      "media": 89.8
     },
     {
       "posicao": 6,
-      "time": "Arsenal PE 87",
-      "pontos": 31,
-      "jogos": 18,
-      "vitorias": 10,
-      "empates": 1,
-      "derrotas": 7,
-      "pontosMarcados": 1646.37,
-      "pontosSofridos": 1539.81,
-      "saldo": 106.56,
-      "media": 91.46
+      "time": "Black Up City",
+      "pontos": 32,
+      "jogos": 19,
+      "vitorias": 9,
+      "empates": 5,
+      "derrotas": 5,
+      "pontosMarcados": 1586.95,
+      "pontosSofridos": 1591.75,
+      "saldo": -4.8,
+      "media": 83.52
     },
     {
       "posicao": 7,
-      "time": "Black Up City",
-      "pontos": 29,
-      "jogos": 18,
-      "vitorias": 8,
-      "empates": 5,
-      "derrotas": 5,
-      "pontosMarcados": 1510.79,
-      "pontosSofridos": 1527.2,
-      "saldo": -16.41,
-      "media": 83.93
+      "time": "Arsenal PE 87",
+      "pontos": 31,
+      "jogos": 19,
+      "vitorias": 10,
+      "empates": 1,
+      "derrotas": 8,
+      "pontosMarcados": 1730.83,
+      "pontosSofridos": 1639.07,
+      "saldo": 91.76,
+      "media": 91.1
     },
     {
       "posicao": 8,
       "time": "KENNEDY TEAM",
       "pontos": 28,
-      "jogos": 18,
+      "jogos": 19,
       "vitorias": 8,
       "empates": 4,
-      "derrotas": 6,
-      "pontosMarcados": 1607.48,
-      "pontosSofridos": 1501.69,
-      "saldo": 105.79,
-      "media": 89.3
+      "derrotas": 7,
+      "pontosMarcados": 1672.34,
+      "pontosSofridos": 1581.04,
+      "saldo": 91.3,
+      "media": 88.02
     },
     {
       "posicao": 9,
-      "time": "Brasmanha SC",
-      "pontos": 25,
-      "jogos": 18,
+      "time": "expresso riachense",
+      "pontos": 27,
+      "jogos": 19,
       "vitorias": 7,
-      "empates": 4,
-      "derrotas": 7,
-      "pontosMarcados": 1633.83,
-      "pontosSofridos": 1603.91,
-      "saldo": 29.92,
-      "media": 90.77
+      "empates": 6,
+      "derrotas": 6,
+      "pontosMarcados": 1731.87,
+      "pontosSofridos": 1726.61,
+      "saldo": 5.26,
+      "media": 91.15
     },
     {
       "posicao": 10,
-      "time": "TEAM CBUM",
-      "pontos": 25,
-      "jogos": 18,
-      "vitorias": 7,
-      "empates": 4,
-      "derrotas": 7,
-      "pontosMarcados": 1529.64,
-      "pontosSofridos": 1557.46,
-      "saldo": -27.82,
-      "media": 84.98
+      "time": "DINOO F.C 10",
+      "pontos": 26,
+      "jogos": 19,
+      "vitorias": 8,
+      "empates": 2,
+      "derrotas": 9,
+      "pontosMarcados": 1708.02,
+      "pontosSofridos": 1749.39,
+      "saldo": -41.37,
+      "media": 89.9
     },
     {
       "posicao": 11,
-      "time": "expresso riachense",
-      "pontos": 24,
-      "jogos": 18,
+      "time": "Serra Verde Futebol Club",
+      "pontos": 26,
+      "jogos": 19,
       "vitorias": 6,
-      "empates": 6,
-      "derrotas": 6,
-      "pontosMarcados": 1647.66,
-      "pontosSofridos": 1655.29,
-      "saldo": -7.63,
-      "media": 91.54
+      "empates": 8,
+      "derrotas": 5,
+      "pontosMarcados": 1722.62,
+      "pontosSofridos": 1716.33,
+      "saldo": 6.29,
+      "media": 90.66
     },
     {
       "posicao": 12,
-      "time": "Bayern 07 J.L 913",
-      "pontos": 23,
-      "jogos": 18,
+      "time": "Brasmanha SC",
+      "pontos": 25,
+      "jogos": 19,
       "vitorias": 7,
-      "empates": 2,
-      "derrotas": 9,
-      "pontosMarcados": 1551.36,
-      "pontosSofridos": 1563.84,
-      "saldo": -12.48,
-      "media": 86.19
+      "empates": 4,
+      "derrotas": 8,
+      "pontosMarcados": 1698.38,
+      "pontosSofridos": 1680.07,
+      "saldo": 18.31,
+      "media": 89.39
     },
     {
       "posicao": 13,
-      "time": "DINOO F.C 10",
-      "pontos": 23,
-      "jogos": 18,
+      "time": "TEAM CBUM",
+      "pontos": 25,
+      "jogos": 19,
       "vitorias": 7,
-      "empates": 2,
-      "derrotas": 9,
-      "pontosMarcados": 1615.06,
-      "pontosSofridos": 1671.33,
-      "saldo": -56.27,
-      "media": 89.73
+      "empates": 4,
+      "derrotas": 8,
+      "pontosMarcados": 1618.15,
+      "pontosSofridos": 1654.67,
+      "saldo": -36.52,
+      "media": 85.17
     },
     {
       "posicao": 14,
-      "time": "Serra Verde Futebol Club",
+      "time": "Bayern 07 J.L 913",
       "pontos": 23,
-      "jogos": 18,
-      "vitorias": 5,
-      "empates": 8,
-      "derrotas": 5,
-      "pontosMarcados": 1625.41,
-      "pontosSofridos": 1627.82,
-      "saldo": -2.41,
-      "media": 90.3
+      "jogos": 19,
+      "vitorias": 7,
+      "empates": 2,
+      "derrotas": 10,
+      "pontosMarcados": 1629.42,
+      "pontosSofridos": 1656.8,
+      "saldo": -27.38,
+      "media": 85.76
     },
     {
       "posicao": 15,
-      "time": "Atletico Juventus T.C",
+      "time": "Cabugi SC",
       "pontos": 22,
-      "jogos": 18,
-      "vitorias": 6,
-      "empates": 4,
-      "derrotas": 8,
-      "pontosMarcados": 1561.72,
-      "pontosSofridos": 1623.79,
-      "saldo": -62.07,
-      "media": 86.76
+      "jogos": 19,
+      "vitorias": 7,
+      "empates": 1,
+      "derrotas": 11,
+      "pontosMarcados": 1623.63,
+      "pontosSofridos": 1667.36,
+      "saldo": -43.73,
+      "media": 85.45
     },
     {
       "posicao": 16,
-      "time": "Cabugi SC",
-      "pontos": 19,
-      "jogos": 18,
+      "time": "Atletico Juventus T.C",
+      "pontos": 22,
+      "jogos": 19,
       "vitorias": 6,
-      "empates": 1,
-      "derrotas": 11,
-      "pontosMarcados": 1544.28,
-      "pontosSofridos": 1602.5,
-      "saldo": -58.22,
-      "media": 85.79
+      "empates": 4,
+      "derrotas": 9,
+      "pontosMarcados": 1633.04,
+      "pontosSofridos": 1708,
+      "saldo": -74.96,
+      "media": 85.95
     },
     {
       "posicao": 17,
       "time": "Águia Dourada 13",
-      "pontos": 18,
-      "jogos": 18,
-      "vitorias": 5,
+      "pontos": 21,
+      "jogos": 19,
+      "vitorias": 6,
       "empates": 3,
       "derrotas": 10,
-      "pontosMarcados": 1458.54,
-      "pontosSofridos": 1701.08,
-      "saldo": -242.54,
-      "media": 81.03
+      "pontosMarcados": 1557.8,
+      "pontosSofridos": 1785.54,
+      "saldo": -227.74,
+      "media": 81.99
     },
     {
       "posicao": 18,
       "time": "Alex Antenas",
-      "pontos": 17,
-      "jogos": 18,
-      "vitorias": 4,
+      "pontos": 20,
+      "jogos": 19,
+      "vitorias": 5,
       "empates": 5,
       "derrotas": 9,
-      "pontosMarcados": 1615.6,
-      "pontosSofridos": 1649.29,
-      "saldo": -33.69,
-      "media": 89.76
+      "pontosMarcados": 1714.55,
+      "pontosSofridos": 1711.03,
+      "saldo": 3.52,
+      "media": 90.24
     },
     {
       "posicao": 19,
       "time": "Alison FCC",
       "pontos": 14,
-      "jogos": 18,
+      "jogos": 19,
       "vitorias": 4,
       "empates": 2,
-      "derrotas": 12,
-      "pontosMarcados": 1356.83,
-      "pontosSofridos": 1631.93,
-      "saldo": -275.1,
-      "media": 75.38
+      "derrotas": 13,
+      "pontosMarcados": 1418.57,
+      "pontosSofridos": 1730.88,
+      "saldo": -312.31,
+      "media": 74.66
     },
     {
       "posicao": 20,
       "time": "Belo Tricolor",
       "pontos": 11,
-      "jogos": 18,
+      "jogos": 19,
       "vitorias": 2,
       "empates": 5,
-      "derrotas": 11,
+      "derrotas": 12,
       "pontosMarcados": 1204.56,
-      "pontosSofridos": 1457.62,
-      "saldo": -253.06,
-      "media": 66.92
+      "pontosSofridos": 1554.63,
+      "saldo": -350.07,
+      "media": 63.4
     }
   ],
   "rodadas": [
@@ -3247,15 +3247,15 @@
           "mandante": {
             "cartoleiro": "Mario Jorge",
             "time": "Atletico Juventus T.C",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 71.32,
+            "resultado": "D",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Jailson",
             "time": "expresso riachense",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 84.21,
+            "resultado": "V",
             "naoEscalou": false
           }
         },
@@ -3263,15 +3263,15 @@
           "mandante": {
             "cartoleiro": "Kaio Henrique",
             "time": "kaio paredão FC 01",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 78.76,
+            "resultado": "E",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Coquinho",
             "time": "Coquinho bebidas",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 76.16,
+            "resultado": "E",
             "naoEscalou": false
           }
         },
@@ -3279,15 +3279,15 @@
           "mandante": {
             "cartoleiro": "Ruan Jose",
             "time": "TEAM CBUM",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 88.51,
+            "resultado": "D",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Janailson Eugênio",
             "time": "Serra Verde Futebol Club",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 97.21,
+            "resultado": "V",
             "naoEscalou": false
           }
         },
@@ -3295,15 +3295,15 @@
           "mandante": {
             "cartoleiro": "jR. Miranda",
             "time": "Black Up City",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 76.16,
+            "resultado": "V",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Kayque",
             "time": "Brasmanha SC",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 64.55,
+            "resultado": "D",
             "naoEscalou": false
           }
         },
@@ -3311,15 +3311,15 @@
           "mandante": {
             "cartoleiro": "Kennedy Gilbert",
             "time": "KENNEDY TEAM",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 64.86,
+            "resultado": "D",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Rafael Justo",
             "time": "Cabugi SC",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 79.35,
+            "resultado": "V",
             "naoEscalou": false
           }
         },
@@ -3327,15 +3327,15 @@
           "mandante": {
             "cartoleiro": "Jose Carlos",
             "time": "Bayern 07 J.L 913",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 78.06,
+            "resultado": "D",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "jadiel",
             "time": "DINOO F.C 10",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 92.96,
+            "resultado": "V",
             "naoEscalou": false
           }
         },
@@ -3343,15 +3343,15 @@
           "mandante": {
             "cartoleiro": "Peixoto",
             "time": "JP90",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 86.81,
+            "resultado": "D",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Severino Anderson",
             "time": "Óia o rato!",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 94.91,
+            "resultado": "V",
             "naoEscalou": false
           }
         },
@@ -3359,15 +3359,15 @@
           "mandante": {
             "cartoleiro": "Igor",
             "time": "Águia Dourada 13",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 99.26,
+            "resultado": "V",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Taylon",
             "time": "Arsenal PE 87",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 84.46,
+            "resultado": "D",
             "naoEscalou": false
           }
         },
@@ -3375,31 +3375,31 @@
           "mandante": {
             "cartoleiro": "Heider",
             "time": "onça pintanda HD 13",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 97.01,
+            "resultado": "V",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Alexandre",
             "time": "Belo Tricolor",
-            "pontuacao": null,
-            "resultado": null,
-            "naoEscalou": false
+            "pontuacao": 0,
+            "resultado": "D",
+            "naoEscalou": true
           }
         },
         {
           "mandante": {
             "cartoleiro": "Alex Aldir",
             "time": "Alex Antenas",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 98.95,
+            "resultado": "V",
             "naoEscalou": false
           },
           "visitante": {
             "cartoleiro": "Alison",
             "time": "Alison FCC",
-            "pontuacao": null,
-            "resultado": null,
+            "pontuacao": 61.74,
+            "resultado": "D",
             "naoEscalou": false
           }
         }
