@@ -1,7 +1,7 @@
 {
   "serie": "E",
   "fonte": "Serie E2.xlsm",
-  "atualizadoEm": "2026-12-03T17:53:13",
+  "atualizadoEm": "2026-12-03T18:13:23",
   "regraResultado": {
     "vitoriaDiferencaMinima": 5,
     "pontosVitoria": 3,
@@ -134,8 +134,8 @@
       "empates": 5,
       "derrotas": 6,
       "pontosMarcados": 1724.47,
-      "pontosSofridos": 1339.76,
-      "saldo": 384.71,
+      "pontosSofridos": 1369.35,
+      "saldo": 355.12,
       "media": 90.76
     },
     {
@@ -211,10 +211,10 @@
       "vitorias": 5,
       "empates": 3,
       "derrotas": 11,
-      "pontosMarcados": 1405.13,
+      "pontosMarcados": 1434.72,
       "pontosSofridos": 1356.41,
-      "saldo": 48.72,
-      "media": 73.95
+      "saldo": 78.31,
+      "media": 75.51
     },
     {
       "posicao": 17,
@@ -3318,9 +3318,9 @@
           "visitante": {
             "cartoleiro": "Ryan",
             "time": "Loucosbet",
-            "pontuacao": 0,
+            "pontuacao": 29.59,
             "resultado": "D",
-            "naoEscalou": true
+            "naoEscalou": false
           }
         },
         {
